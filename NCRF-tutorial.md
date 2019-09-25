@@ -1,8 +1,5 @@
-Welcome to the neuro-currentRF wiki!
+Welcome to the neuro-currentRF tutorial!
 
-```python
-%matplotlib inline
-```
 
 For this tutorial, we use the auditory Brainstorm tutorial dataset [1] that is available as a part of the Brainstorm software.
 
