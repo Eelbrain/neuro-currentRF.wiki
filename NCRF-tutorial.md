@@ -210,7 +210,7 @@ print(meg)
 
 
 
-![](/proloyd/neuro-currentRF/tree/master/example/output_5_3.png)
+![](https://github.com/proloyd/neuro-currentRF/blob/master/example/output_5_3.png)
 
 
 ## Continuous stimulus variable construction
@@ -237,7 +237,7 @@ s = plot.LineStack(eelbrain.combine([stim1, stim2]))
 ```
 
 
-![](/proloyd/neuro-currentRF/tree/master/example/output_7_0.png)
+![](https://github.com/proloyd/neuro-currentRF/blob/master/example/output_7_0.png)
 
 
 ## Noise covariance estimation
@@ -507,11 +507,11 @@ p = sp.plot_table(view='lateral')
 
 
 
-![](/proloyd/neuro-currentRF/tree/master/example/output_17_1.png)
+![](https://github.com/proloyd/neuro-currentRF/blob/master/example/output_17_1.png)
 
 
 
-![](/proloyd/neuro-currentRF/tree/master/example/output_17_2.png)
+![](https://github.com/proloyd/neuro-currentRF/blob/master/example/output_17_2.png)
 
 # Downloads
 [python source code](/proloyd/neuro-currentRF/tree/master/example/example.py)
