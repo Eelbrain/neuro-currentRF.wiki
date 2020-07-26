@@ -2,7 +2,12 @@ Welcome to the neuro-currentRF wiki!
 
 The magnetoencephalography (MEG) response to continuous auditory stimuli, such as speech, is commonly described using a linear filter, the auditory temporal response function (TRF). Though components of the sensor level TRFs have been well characterized, the cortical distributions of the underlying neural responses are not well-understood. In our recent work, we provide a unified framework for determining the TRFs of neural sources directly from the MEG data, by integrating the TRF and distributed forward source models into one, and casting the joint estimation task as a Bayesian optimization problem. we introduce the Neuro-Current Response Functions (NCRFs), a set of linear filters, spatially distributed throughout the cortex, that predict the cortical currents giving rise to the observed ongoing MEG data in response to continuous speech. In summary, we provide a principled whole brain encoding model for sensory processing as well as an estimation paradigm for MEG source analysis tailored to extracting the cortical origin of neural responses to continuous stimuli. For more details please refer to [1], [2].
 
-![NCRFs to the acoustic envelope](https://ars.els-cdn.com/content/image/1-s2.0-S105381192030015X-mmc1.mp4)
+<!-- blank line -->
+<figure class="video_container">
+  <iframe src="https://ars.els-cdn.com/content/image/1-s2.0-S105381192030015X-mmc1.mp4" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
+<!-- blank line -->
+![NCRFs to the acoustic envelope]()
 
 
 ## References
