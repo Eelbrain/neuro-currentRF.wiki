@@ -4,10 +4,12 @@ The magnetoencephalography (MEG) response to continuous auditory stimuli, such a
 
 <!-- blank line -->
 <figure class="video_container">
-  <iframe src="https://ars.els-cdn.com/content/image/1-s2.0-S105381192030015X-mmc1.mp4" frameborder="0" allowfullscreen="true"> </iframe>
+  <video controls="true" allowfullscreen="true" poster="path/to/poster_image.png">
+    <source src="https://ars.els-cdn.com/content/image/1-s2.0-S105381192030015X-mmc1.mp4" type="video/mp4">
+    <source src="path/to/video.ogg" type="video/ogg">
+    <source src="path/to/video.webm" type="video/webm">
+  </video>
 </figure>
-<!-- blank line -->
-![NCRFs to the acoustic envelope]()
 
 
 ## References
